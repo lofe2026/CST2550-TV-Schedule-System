@@ -1,0 +1,15 @@
+CREATE DATABASE TvSchedulerDb;
+GO
+USE TvSchedulerDb;
+GO
+
+CREATE TABLE Programs (
+    ProgramId INT NOT NULL PRIMARY KEY,
+    Title NVARCHAR(200) NOT NULL,
+    Channel NVARCHAR(100) NOT NULL,
+    StartTime DATETIME NOT NULL,
+    EndTime DATETIME NOT NULL,
+    Genre NVARCHAR(100) NULL,
+    Description NVARCHAR(500) NULL
+);
+GO
